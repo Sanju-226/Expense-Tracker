@@ -1,0 +1,129 @@
+:root {
+    --primary: #2563eb;
+    --success: #22c55e;
+    --danger: #ef4444;
+    --bg: #f8fafc;
+    --card-bg: #ffffff;
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background: url(https://w0.peakpx.com/wallpaper/23/622/HD-wallpaper-rupee-fire-indian-currency-power.jpg) no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Inter', sans-serif;
+    color: var(--ink);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 440px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+header h1 { font-size: 1.5rem; font-weight: 600; color: var(--primary); }
+
+.calendar-input input {
+    border: 1px solid #e2e8f0;
+    padding: 5px;
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+.card {
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+    margin-bottom: 15px;
+}
+
+.balance-card { text-align: center; border-bottom: 4px solid var(--primary); }
+.balance-card h2 { font-size: 2rem; margin: 10px 0; }
+
+.progress-bar-bg {
+    background: #e2e8f0;
+    height: 8px;
+    border-radius: 10px;
+    margin: 10px 0;
+    overflow: hidden;
+}
+
+.progress-bar-fill {
+    height: 100%;
+    width: 0%;
+    background: var(--success);
+    transition: width 0.4s ease;
+}
+
+.settings-card { display: flex; justify-content: space-between; align-items: center; font-size: 0.9rem; }
+.income-input-group input {
+    border: none;
+    border-bottom: 1px solid var(--primary);
+    width: 80px;
+    font-weight: 600;
+    outline: none;
+    padding: 2px;
+}
+
+.stats-row { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 20px; }
+.stat-box { background: #fff; padding: 15px; border-radius: 12px; text-align: center; }
+.text-green { color: var(--success); font-weight: 600; }
+.text-red { color: var(--danger); font-weight: 600; }
+
+.transaction-list { list-style: none; margin: 10px 0; max-height: 200px; overflow-y: auto; }
+.transaction-list li {
+    background: #fff;
+    margin-bottom: 8px;
+    padding: 12px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: transform 0.2s;
+}
+
+.transaction-list li:hover { transform: scale(1.02); }
+.transaction-list li.plus { border-left: 4px solid var(--success); }
+.transaction-list li.minus { border-left: 4px solid var(--danger); }
+
+.del-btn {
+    background: #fee2e2;
+    color: var(--danger);
+    border: none;
+    padding: 4px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.7rem;
+}
+
+.entry-section input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 12px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
